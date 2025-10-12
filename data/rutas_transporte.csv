@@ -1,0 +1,8 @@
+origen,destino,linea,tiempo_min,transbordos,congestion
+A,B,L1,3,0,baja
+A,C,L1,7,1,media
+B,C,L2,4,0,media
+C,E,L1,6,1,alta
+C,D,L4,5,0,alta
+D,F,L3,10,0,baja
+E,F,L2,7,0,media
