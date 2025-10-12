@@ -47,3 +47,16 @@ ejemplo = pd.DataFrame({
 prediccion = modelo.predict(ejemplo)[0]
 congestion_predicha = label_encoders["congestion"].inverse_transform([prediccion])[0]
 print(f"\n🚍 Predicción para el trayecto A → B (L1, 4 min, sin transbordo): {congestion_predicha}")
+def predecir_calidad_ruta(tiempo_min, transbordos, congestion):
+    """
+    Simula una predicción de calidad de la ruta con base en los parámetros dados.
+    """
+    # Regla simple basada en los datos del modelo
+    if congestion == 'alta' or tiempo_min > 8:
+        return 'alta'
+    elif congestion == 'media' or (5 <= tiempo_min <= 8):
+        return 'media'
+    else:
+        return 'baja'
+
+
